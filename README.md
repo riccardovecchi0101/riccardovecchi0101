@@ -33,6 +33,8 @@ A FreeRTOS-based robotic arm controlled by a Raspberry Pi Pico W.
 
 **Personal Trainer Platform**
 A Django web application for workout management and progress tracking.
+https://enricodaloliocoaching.it
+
 
 ### 🎓 Education
 
