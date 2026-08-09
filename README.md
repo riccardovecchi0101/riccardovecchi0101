@@ -8,18 +8,6 @@ I'm interested in building secure software, working with systems and cloud infra
 
 Cybersecurity · Secure Software · Backend Development · Linux & Systems · Cloud · IoT & Embedded
 
-### 🛠️ Tech I work with
-
-**Languages:** C · C++ · Python · Java · JavaScript · SQL
-
-**Web:** Django · Flask · HTML/CSS · Bootstrap · Bulma
-
-**Cloud & Systems:** Linux · Docker · Google Cloud · Railway
-
-**Databases:** PostgreSQL · SQLite · Firestore
-
-**IoT & Embedded:** MQTT · FreeRTOS · Raspberry Pi Pico / Pico W
-
 ### 🚀 Some things I've built
 
 **QRGenerator**
